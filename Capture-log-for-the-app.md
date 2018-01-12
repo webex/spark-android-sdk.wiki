@@ -27,7 +27,7 @@ Spark SDK offers a log capture utils to read from logcat
 |LogLevel.VERBOSE|adb logcat *:V \| grep \<processId\>|
 |LogLevel.ALL|adb logcat *:V|
 
-and write the output to a rolling set of files in the app’s external ’cache/logs' storage, which is /sdcard/Android/data/<application package>/cache/logs/ specifically.
+and write the output to a rolling set of files in the app’s external ’cache/logs' storage, which is /sdcard/Android/data/\<application package\>/cache/logs/ specifically.
 The number and size of files is currently hard-coded below and start at zero (e.g. cache/logs/ssdk0.log)
 ```
 private static final int  MAX_DEBUG_LOG_FILES = 5;
