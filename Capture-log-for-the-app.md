@@ -2,14 +2,14 @@ The user application can set log level of the logging and save log to files usin
 
 # Log level
 
-There are following 7 levels for logging.
+There are following 7 levels for logging,
 ```
 public enum LogLevel {
     NO, ERROR, WARNING, INFO, DEBUG, VERBOSE, ALL
 }
 ```
 
-And the log level can be set with 
+and the log level can be set with 
 ```
 spark.setLogLevel(Spark.LogLevel.DEBUG)
 ```
@@ -27,8 +27,7 @@ Spark SDK offers a log capture utils to read from logcat
 |VERBOSE|adb logcat *:V \| grep processId|
 |ALL|adb logcat *:V|
 
-and write the output to a rolling set of files in the app’s external ’cache/logs' storage
-, which is /sdcard/Android/data/<application package>/cache/logs/ specifically.
+and write the output to a rolling set of files in the app’s external ’cache/logs' storage, which is /sdcard/Android/data/<application package>/cache/logs/ specifically.
 The number and size of files is currently hard-coded below and start at zero (e.g. cache/logs/ssdk0.log)
 ```
 private static final int  MAX_DEBUG_LOG_FILES = 5;
