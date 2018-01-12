@@ -2,7 +2,7 @@ The user application can set log level of the logging and save log to files usin
 
 # Log level
 
-There are following 7 levels for logging,
+There are following 7 levels for logging
 ```
 public enum LogLevel {
     NO, ERROR, WARNING, INFO, DEBUG, VERBOSE, ALL
@@ -15,7 +15,7 @@ spark.setLogLevel(Spark.LogLevel.DEBUG)
 ```
 # Log capture
 
-Spark SDK offers a log capture utils to read from logcat,
+Spark SDK offers a log capture utils to read from logcat
 
 |Spark SDK|Log Capture|
 |--------|:-----|
