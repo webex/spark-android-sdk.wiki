@@ -19,13 +19,13 @@ Spark SDK offers a log capture utils to read from logcat
 
 |Spark SDK|Log Capture|
 |--------|:-----|
-|NO|adb logcat *:S \| grep \<processId\>|
-|ERROR|adb logcat *:E \| grep \<processId\>|
-|WARN|adb logcat *:W \| grep \<processId\>|
-|INFO|adb logcat SQ:W wels:W *:I \| grep \<processId\>|
-|DEBUG|adb logcat SQ:W wels:W UTIL:W *:&#68; \| grep \<processId\>|
-|VERBOSE|adb logcat *:V \| grep \<processId\>|
-|ALL|adb logcat *:V|
+|LogLevel.NO|adb logcat *:S \| grep \<processId\>|
+|LogLevel.ERROR|adb logcat *:E \| grep \<processId\>|
+|LogLevel.WARN|adb logcat *:W \| grep \<processId\>|
+|LogLevel.INFO|adb logcat SQ:W wels:W *:I \| grep \<processId\>|
+|LogLevel.DEBUG|adb logcat SQ:W wels:W UTIL:W *:&#68; \| grep \<processId\>|
+|LogLevel.VERBOSE|adb logcat *:V \| grep \<processId\>|
+|LogLevel.ALL|adb logcat *:V|
 
 and write the output to a rolling set of files in the app’s external ’cache/logs' storage, which is /sdcard/Android/data/<application package>/cache/logs/ specifically.
 The number and size of files is currently hard-coded below and start at zero (e.g. cache/logs/ssdk0.log)
