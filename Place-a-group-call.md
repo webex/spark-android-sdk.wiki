@@ -42,17 +42,17 @@
     public void onCallMembershipChanged(CallMembershipChangedEvent callMembershipChangeEvent) {
         CallMembership membership = callMembershipChangeEvent.getCallMembership();
         if (callMembershipChangeEvent instanceof MembershipJoinedEvent) {
-            Ln.d("The "+membership.getEmail()+" accept the call and joins to the Room");
+            Ln.d("The " + membership.getEmail() + " accept the call and joins to the Room");
         } else if (callMembershipChangeEvent instanceof MembershipLeftEvent) {
-            Ln.d("The "+membership.getEmail()+" hangup the call and leaves to the Room");
+            Ln.d("The " + membership.getEmail() + " hangup the call and leaves to the Room");
         } else if (callMembershipChangeEvent instanceof MembershipDeclinedEvent) {
-            Ln.d("The "+membership.getEmail()+" decline the call");
+            Ln.d("The " + membership.getEmail() + " decline the call");
         } else if (callMembershipChangeEvent instanceof MembershipSendingVideoEvent) {
-            Ln.d("The "+membership.getEmail()+(membership.isSendingVideo() ? " unmute ":" mute " )+" video");
+            Ln.d("The " + membership.getEmail() + (membership.isSendingVideo() ? " unmute ":" mute " ) + " video");
         } else if (callMembershipChangeEvent instanceof MembershipSendingAudioEvent) {
-            Ln.d("The "+membership.getEmail()+(membership.isSendingAudio() ? " unmute ":" mute " )+" voice");
+            Ln.d("The " + membership.getEmail() + (membership.isSendingAudio() ? " unmute ":" mute " ) + " voice");
         } else if (callMembershipChangeEvent instanceof MembershipSendingSharingEvent) {
-            Ln.d("The "+membership.getEmail()+(membership.isSendingShare() ? " start ":" stop " )+" sharing");
+            Ln.d("The " + membership.getEmail() + (membership.isSendingShare() ? " start ":" stop " ) + " sharing");
         }
     }
     ```
