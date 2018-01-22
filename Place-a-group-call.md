@@ -26,7 +26,7 @@
 3. Dial a room by room id to make a group call with all peoples in the room.
 
     ```java
-    spark.phone.dial(roomId, MediaOption.audioVideoShare(new Pair<>(localView,remoteView),shareView), (result) -> {
+    spark.phone().dial(roomId, MediaOption.audioVideoShare(new Pair<>(localView,remoteView),shareView), (result) -> {
             if (result.isSuccessful()) {
                 call = result.getData();
                 call.setObserver(callObserver);
