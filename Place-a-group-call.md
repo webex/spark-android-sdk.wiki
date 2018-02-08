@@ -52,7 +52,7 @@
         } else if (callMembershipChangeEvent instanceof MembershipSendingAudioEvent) {
             Ln.d("The " + membership.getEmail() + (membership.isSendingAudio() ? " unmute ":" mute " ) + " voice");
         } else if (callMembershipChangeEvent instanceof MembershipSendingSharingEvent) {
-            Ln.d("The " + membership.getEmail() + (membership.isSendingShare() ? " start ":" stop " ) + " sharing");
+            Ln.d("The " + membership.getEmail() + (membership.isSendingSharing() ? " start ":" stop " ) + " sharing");
         }
     }
     ```
