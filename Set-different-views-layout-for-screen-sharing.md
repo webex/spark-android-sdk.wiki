@@ -30,9 +30,9 @@ spark.phone().dial("coworker@acm.com", option, (result) -> {
 public void onMediaChanged(MediaChangedEvent mediaChangedEvent) {
     if (mediaChangedEvent instanceof RemoteSendingSharingEvent) {
         if (((RemoteSendingSharingEvent) mediaChangedEvent).isSending()) {
-            mediaChangedEvent.getCall().setShareRenderView(shareView);
+            mediaChangedEvent.getCall().setSharingRenderView(shareView);
         } else if (!((RemoteSendingSharingEvent) mediaChangedEvent).isSending()) {
-            mediaChangedEvent.getCall().setShareRenderView(null);
+            mediaChangedEvent.getCall().setSharingRenderView(null);
         }
     }
 }
